@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharks Tank Pakistan - Where Bright Minds Secure Game-Changing Investments</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary-blue: #0a2c5e;
+            --accent-blue: #1e6fd9;
+            --light-blue: #e8f1ff;
+            --gold: #f5b40a;
+            --dark-gray: #333;
+            --light-gray: #f5f5f5;
+            --text-gray: #666;
+            --white: #ffffff;
+        }
+        
+        body {
+            color: var(--dark-gray);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header Styles */
+        header {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 15px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo i {
+            color: var(--gold);
+            font-size: 28px;
+        }
+        
+        .logo h1 {
+            font-size: 24px;
+            font-weight: 700;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: var(--gold);
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 44, 94, 0.9), rgba(10, 44, 94, 0.8)), url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--white);
+            text-align: center;
+            padding: 80px 20px;
+            margin-bottom: 40px;
+        }
+        
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero p {
+            font-size: 18px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: var(--gold);
+            color: var(--primary-blue);
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 18px;
+            transition: all 0.3s;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .cta-button:hover {
+            background-color: var(--white);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+        }
+        
+        /* Subscription Section */
+        .subscription {
+            background-color: var(--light-blue);
+            padding: 50px 20px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .subscription h3 {
+            color: var(--primary-blue);
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+        
+        .subscription p {
+            color: var(--text-gray);
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .subscribe-form {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+            gap: 10px;
+        }
+        
+        .subscribe-form input {
+            flex: 1;
+            padding: 15px;
+            border: 2px solid #ddd;
+            border-radius: 30px;
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        
+        .subscribe-form input:focus {
+            border-color: var(--accent-blue);
+        }
+        
+        .subscribe-form button {
+            background-color: var(--primary-blue);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            padding: 0 30px;
+            font-weight: 600;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .subscribe-form button:hover {
+            background-color: var(--accent-blue);
+        }
+        
+        /* Tools Section */
+        .tools {
+            margin-bottom: 50px;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            color: var(--primary-blue);
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background-color: var(--gold);
+            margin: 10px auto;
+        }
+        
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .tool-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+        }
+        
+        .tool-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .tool-card-content {
+            padding: 25px;
+        }
+        
+        .tool-card h4 {
+            color: var(--primary-blue);
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+        
+        .tool-card p {
+            color: var(--text-gray);
+            margin-bottom: 20px;
+        }
+        
+        .tool-button {
+            display: inline-block;
+            background-color: var(--accent-blue);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background-color 0.3s;
+        }
+        
+        .tool-button:hover {
+            background-color: var(--primary-blue);
+        }
+        
+        /* Updates Section */
+        .updates {
+            margin-bottom: 50px;
+        }
+        
+        .updates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+        
+        .update-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .update-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .update-card-content {
+            padding: 20px;
+        }
+        
+        .update-category {
+            display: inline-block;
+            background-color: var(--light-blue);
+            color: var(--accent-blue);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        
+        .update-card h4 {
+            color: var(--primary-blue);
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .update-card p {
+            color: var(--text-gray);
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .update-link {
+            color: var(--accent-blue);
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        /* Sharks Section */
+        .sharks {
+            margin-bottom: 50px;
+        }
+        
+        .sharks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        
+        .shark-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+        
+        .shark-card img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .shark-card-content {
+            padding: 20px;
+        }
+        
+        .shark-card h4 {
+            color: var(--primary-blue);
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .shark-card p {
+            color: var(--text-gray);
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+        
+        /* Episodes Section */
+        .episodes {
+            margin-bottom: 50px;
+        }
+        
+        .episodes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .episode-card {
+            background-color: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+        }
+        
+        .episode-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .episode-card-content {
+            padding: 20px;
+        }
+        
+        .episode-number {
+            color: var(--accent-blue);
+            font-weight: 700;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        
+        .episode-card h4 {
+            color: var(--primary-blue);
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        /* Season 2 Announcement */
+        .season-announcement {
+            background-color: var(--light-blue);
+            padding: 50px 20px;
+            text-align: center;
+            margin-bottom: 50px;
+            border-radius: 10px;
+        }
+        
+        .season-announcement h3 {
+            color: var(--primary-blue);
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+        
+        .season-announcement p {
+            color: var(--text-gray);
+            max-width: 800px;
+            margin: 0 auto 30px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 50px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h4 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: var(--gold);
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column a:hover {
+            color: var(--gold);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #aaa;
+            font-size: 14px;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero h2 {
+                font-size: 36px;
+            }
+            
+            .subscribe-form {
+                flex-direction: column;
+            }
+            
+            .subscribe-form input, .subscribe-form button {
+                width: 100%;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px;
+            }
+            
+            .hero h2 {
+                font-size: 30px;
+            }
+            
+            .section-title {
+                font-size: 30px;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero {
+                padding: 60px 20px;
+            }
+            
+            .hero h2 {
+                font-size: 26px;
+            }
+            
+            .section-title {
+                font-size: 26px;
+            }
+            
+            .tool-card, .update-card, .shark-card, .episode-card {
+                margin: 0 10px;
+            }
+            
+            .tools-grid, .updates-grid, .sharks-grid, .episodes-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-fish"></i>
+                <h1>SHARKS TANK PAKISTAN</h1>
+            </div>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#sharks">Sharks</a></li>
+                    <li><a href="#episodes">Episodes</a></li>
+                    <li><a href="#updates">News & Updates</a></li>
+                    <li><a href="#tools">Finance Tools</a></li>
+                    <li><a href="#subscribe">Subscribe</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Where Pakistan's Brightest Minds Secure Game-Changing Investments!</h2>
+            <p>Welcome to Sharks Tank Pakistan – The ultimate platform where bold entrepreneurs pitch their innovative ideas to Pakistan's top investors. Watch dreams come to life as passionate founders seek funding to transform their visions into successful ventures.</p>
+            <a href="#subscribe" class="cta-button">Join the Shark Tank Pakistan Community!</a>
+        </div>
+    </section>
+
+    <!-- Subscription Section -->
+    <section class="subscription" id="subscribe">
+        <div class="container">
+            <h3>Don't Miss Exclusive Insights & Updates</h3>
+            <p>Subscribe now to stay informed about groundbreaking pitches, inspiring entrepreneurial journeys, and innovative business ideas shaping Pakistan's future. Be the first to know about upcoming episodes, special events, and more.</p>
+            <form class="subscribe-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Finance Tools Section -->
+    <section class="tools" id="tools">
+        <div class="container">
+            <h2 class="section-title">Finance Calculators & Tools</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-card-content">
+                        <h4>Equity Loan Calculator</h4>
+                        <p>Ready to fund your business ideas and take your venture to the next level? Use our Equity Loan Calculator today to unlock the funding potential your business needs to grow, innovate, and succeed.</p>
+                        <a href="#" class="tool-button">Start Calculating Now</a>
+                    </div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-card-content">
+                        <h4>Valuation Calculator</h4>
+                        <p>Discover Your Business's True Worth with Our Valuation Calculator! Assess your business's worth, attract investors, and pave the way for innovation and success.</p>
+                        <a href="#" class="tool-button">Start Calculating Now</a>
+                    </div>
+                </div>
+                <div class="tool-card">
+                    <div class="tool-card-content">
+                        <h4>Startup Dilution Calculator</h4>
+                        <p>How Much Equity Should You Give Away? Model your funding round to understand equity dilution with our 2025 guide and premium cap table simulation tool.</p>
+                        <a href="#" class="tool-button">Read More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Updates Section -->
+    <section class="updates" id="updates">
+        <div class="container">
+            <h2 class="section-title">Latest Updates & Resources</h2>
+            <div class="updates-grid">
+                <div class="update-card">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Investment Funds">
+                    <div class="update-card-content">
+                        <span class="update-category">INVESTMENT GUIDE</span>
+                        <h4>Investment Funds for Developing Countries: Best Guide 2025</h4>
+                        <p>Investment funds for developing countries are pooled capital vehicles that invest in projects, companies, and...</p>
+                        <a href="#" class="update-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="update-card">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Business Operations">
+                    <div class="update-card-content">
+                        <span class="update-category">BUSINESS EFFICIENCY</span>
+                        <h4>12 Methods to Streamline Small Business Operations</h4>
+                        <p>Running a small business is no easy task — every hour, tool, and decision matters...</p>
+                        <a href="#" class="update-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="update-card">
+                    <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="LLM API">
+                    <div class="update-card-content">
+                        <span class="update-category">TECH TOOL</span>
+                        <h4>Advanced LLM API Price Calculator (Updated 2025)</h4>
+                        <p>Compare 10+ providers with real-time pricing as of 2025. Configuration input and cost analysis tools included.</p>
+                        <a href="#" class="update-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sharks Section -->
+    <section class="sharks" id="sharks">
+        <div class="container">
+            <h2 class="section-title">Meet The Sharks - Pakistan's Top Business Leaders</h2>
+            <div class="sharks-grid">
+                <div class="shark-card">
+                    <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Rabeel Warraich">
+                    <div class="shark-card-content">
+                        <h4>Rabeel Warraich</h4>
+                        <p>Shark Tank Pakistan's powerhouse investor and a shining star in the world of entrepreneurship.</p>
+                        <a href="#" class="update-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="shark-card">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Romanna Dada">
+                    <div class="shark-card-content">
+                        <h4>Romanna Dada</h4>
+                        <p>A name that resonates with ambition, resilience, and a fierce passion for entrepreneurship.</p>
+                        <a href="#" class="update-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="shark-card">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Faisal Aftab">
+                    <div class="shark-card-content">
+                        <h4>Faisal Aftab</h4>
+                        <p>Wants to use the fund to supercharge Pakistani ventures. Doesn't step into investments lightly.</p>
+                        <a href="#" class="update-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="shark-card">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Karim Teli">
+                    <div class="shark-card-content">
+                        <h4>Karim Teli</h4>
+                        <p>A well-known Pakistani entrepreneur and investor with a game-changing journey on Shark Tank Pakistan.</p>
+                        <a href="#" class="update-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Episodes Section -->
+    <section class="episodes" id="episodes">
+        <div class="container">
+            <h2 class="section-title">Relive Every Pitch - Watch Shark Tank Pakistan Episodes!</h2>
+            <div class="episodes-grid">
+                <div class="episode-card">
+                    <img src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Episode 13">
+                    <div class="episode-card-content">
+                        <div class="episode-number">Episode 13</div>
+                        <h4>Deals from the Grand Finale</h4>
+                        <p>The grand finale of Shark Tank Pakistan delivered an unforgettable showcase of innovative pitches and groundbreaking deals.</p>
+                        <a href="#" class="update-link">Watch Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="episode-card">
+                    <img src="https://images.unsplash.com/photo-1556761175-4b5c5d3d2a6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Episode 12">
+                    <div class="episode-card-content">
+                        <div class="episode-number">Episode 12</div>
+                        <h4>Inspiring Pitches</h4>
+                        <p>Showcased a dynamic range of innovative pitches that highlighted the entrepreneurial talent in Pakistan.</p>
+                        <a href="#" class="update-link">Watch Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="episode-card">
+                    <img src="https://images.unsplash.com/photo-1559136555-7c5f0f5e5c5c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Episode 11">
+                    <div class="episode-card-content">
+                        <div class="episode-number">Episode 11</div>
+                        <h4>Lessons and Deals</h4>
+                        <p>Showcased an exciting array of entrepreneurial talent, highlighting the innovation and business acumen of Pakistan's founders.</p>
+                        <a href="#" class="update-link">Watch Now <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Season 2 Announcement -->
+    <section class="season-announcement">
+        <div class="container">
+            <h3>✨ Shark Tank Pakistan Season 2: When Will It Start? Stay Updated! ✨</h3>
+            <p>As of now, Shark Tank Pakistan Season 2 has not been officially announced. With Season 1 recently concluding, fans and aspiring entrepreneurs are eagerly awaiting updates. However, there is no confirmed launch date yet.</p>
+            <p>To stay informed about Shark Tank Pakistan Season 2, make sure to subscribe to our newsletter and follow our official social media pages for the latest news and announcements.</p>
+            <a href="#subscribe" class="cta-button">Subscribe for Updates</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Sharks Tank Pakistan</h4>
+                    <p>Where innovation meets opportunity! Our platform empowers aspiring entrepreneurs to showcase their business ideas and secure life-changing investments from top industry leaders.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#episodes">Episodes</a></li>
+                        <li><a href="#sharks">Sharks</a></li>
+                        <li><a href="#updates">News & Updates</a></li>
+                        <li><a href="#tools">Finance Calculators</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Entrepreneurs</a></li>
+                        <li><a href="#">Investment & Finance</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Subscribe</h4>
+                    <p>Join our community to get the latest updates on Shark Tank Pakistan.</p>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Sharks Tank Pakistan, All Right Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const nav = document.querySelector('nav');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            nav.style.display = nav.style.display === 'flex' ? 'none' : 'flex';
+        });
+        
+        // Form submission handling
+        const forms = document.querySelectorAll('form');
+        forms.forEach(form => {
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const email = form.querySelector('input[type="email"]').value;
+                if(email) {
+                    alert(`Thank you for subscribing with email: ${email}. You'll receive updates soon!`);
+                    form.reset();
+                }
+            });
+        });
+        
+        // Responsive menu handling
+        window.addEventListener('resize', () => {
+            if(window.innerWidth > 768) {
+                nav.style.display = '';
+            } else {
+                nav.style.display = 'none';
+            }
+        });
+        
+        // Initialize - hide menu on mobile on load
+        window.addEventListener('load', () => {
+            if(window.innerWidth <= 768) {
+                nav.style.display = 'none';
+                mobileMenuBtn.style.display = 'block';
+            } else {
+                mobileMenuBtn.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
+
